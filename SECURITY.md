@@ -3,7 +3,7 @@
 
 ## Supported product
 
-This repository contains the open-source code for **Overemployed-Job Bot**.
+This repository contains the open-source code for **Multi-Client Job Bot**.
 Security reports should target the current `main` branch.
 
 ## Reporting a vulnerability

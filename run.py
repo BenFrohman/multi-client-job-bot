@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # Copyright 2026 Benjamin Stanley Frohman. Licensed under the Apache License, Version 2.0.
 """
-Overemployed-Job Bot – entry point.
+Multi-Client Job Bot – entry point.
 Developer: Benjamin Stanley Frohman
 
 Usage:

@@ -1,7 +1,7 @@
 <!-- Copyright 2026 Benjamin Stanley Frohman. Licensed under the Apache License, Version 2.0. -->
 # Contributing
 
-Overemployed-Job Bot is free and open source under the Apache License 2.0. Issues and pull requests are welcome.
+Multi-Client Job Bot is free and open source under the Apache License 2.0. Issues and pull requests are welcome.
 
 ## Ground rules
 

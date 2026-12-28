@@ -1,6 +1,6 @@
-# Overemployed-Job Bot
+# Multi-Client Job Bot
 
-[![ci.yml](https://github.com/BenFrohman/overemployed-job-bot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/BenFrohman/overemployed-job-bot/actions/workflows/ci.yml)
+[![ci.yml](https://github.com/BenFrohman/multi-client-job-bot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/BenFrohman/multi-client-job-bot/actions/workflows/ci.yml)
 
 **Developer:** Benjamin Stanley Frohman  
 **Status:** Free and open source ([Apache-2.0](LICENSE)). A multi-user job finder that matches people to work that fits their skills **and** their purpose.
@@ -100,7 +100,7 @@ Optional: install `sentence-transformers` and set `MATCH_EMBEDDINGS=true` to ble
 ## Quick start (local)
 
 ```bash
-cd overemployed-job-bot
+cd multi-client-job-bot
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 playwright install chromium

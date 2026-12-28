@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it using the metadata below."
-title: "Overemployed-Job Bot — free, open-source, multi-user bot for remote AI job hunting"
+title: "Multi-Client Job Bot — free, open-source, multi-user bot for remote AI job hunting"
 authors:
   - family-names: "Frohman"
     given-names: "Benjamin Stanley"
@@ -8,4 +8,4 @@ authors:
     orcid: "https://orcid.org/0009-0006-7068-3718"
     email: "frohmanbenjamin@gmail.com"
 license: "Apache-2.0"
-repository-code: "https://github.com/BenFrohman/overemployed-job-bot"
+repository-code: "https://github.com/BenFrohman/multi-client-job-bot"

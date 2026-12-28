@@ -25,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from app.polite import FetchError, PoliteClient  # noqa: E402
 from app.registry import ATS, REGISTRY_PATH, is_alive, probe_name, probe_url, valid_slug  # noqa: E402
 
-UA = "overemployed-job-bot-registry/1.0 (+https://github.com/BenFrohman/overemployed-job-bot)"
+UA = "multi-client-job-bot-registry/1.0 (+https://github.com/BenFrohman/multi-client-job-bot)"
 LASTROUND = ("https://raw.githubusercontent.com/fyrosofttech/lastroundai-hiring-data/main/"
              "ats-directory/lastroundai-ats-company-directory-2026-08.csv")
 AFRICA = "https://raw.githubusercontent.com/Thelastpoet/africa-ats-directory/main/companies/{ats}.json"

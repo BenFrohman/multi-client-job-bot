@@ -65,7 +65,7 @@ HN_ITEM = {"id": 999, "children": [
 
 
 def _handler(request: httpx.Request) -> httpx.Response:
-    assert request.headers["user-agent"].startswith("overemployed-job-bot/")
+    assert request.headers["user-agent"].startswith("multi-client-job-bot/")
     if request.url.host == "broken.example":
         raise httpx.ConnectTimeout("timeout", request=request)
     if request.url.host == "hn.algolia.com":

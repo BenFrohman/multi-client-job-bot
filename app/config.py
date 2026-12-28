@@ -10,7 +10,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
-    app_name: str = "Overemployed-Job Bot"
+    app_name: str = "Multi-Client Job Bot"
     app_host: str = "127.0.0.1"
     app_port: int = 8743
     base_url: str = "http://127.0.0.1:8743"
@@ -56,7 +56,7 @@ class Settings(BaseSettings):
     match_embeddings: bool = False
     embedding_model: str = "all-MiniLM-L6-v2"
     match_rate_limit: int = 60
-    scanner_user_agent: str = "overemployed-job-bot/1.0 (+https://github.com/BenFrohman/overemployed-job-bot)"
+    scanner_user_agent: str = "multi-client-job-bot/1.0 (+https://github.com/BenFrohman/multi-client-job-bot)"
 
     def csv_list(self, value: str) -> list[str]:
         return [v.strip() for v in value.split(",") if v.strip()]
